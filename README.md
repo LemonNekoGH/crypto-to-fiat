@@ -1,5 +1,8 @@
 # crypto-to-fiat
 
+> [!WARNING]
+> This project has been archived since 2026-12-10.
+
 ## Project setup
 ```
 yarn install
